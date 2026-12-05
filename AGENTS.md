@@ -53,10 +53,11 @@ The `update-docs` skill does this check on request.
 
 ## Models
 
-- Default: Opus, low effort.
-- Use Sonnet or Haiku for simple or mechanical work where it fits.
-- Have Opus check their work before you call it done.
+- Main model: Sonnet.
+- Ask Opus before you commit to a plan, when you're stuck, and before you call work done. Claude Code does this through its advisor setting.
+- Subagents default to Sonnet. Use Haiku for simple, mechanical subagent jobs: lookups, renames, formatting, boilerplate.
 - Raise effort only for hard problems.
+- Use Fable only if Opus can't get it right.
 
 Details: `docs/model-selection.md`.
 
